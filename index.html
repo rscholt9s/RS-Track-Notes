@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>RS Track Notes</title>
+  <meta name="apple-mobile-web-app-title" content="RS Track Notes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    :root {
+      --bg-primary: #000000;
+      --bg-secondary: #1c1c1e;
+      --bg-tertiary: #2c2c2e;
+      --bg-elevated: #242426;
+      --bg-header: rgba(0, 0, 0, 0.90);
+      --border-color: #38383a;
+      --text-primary: #ffffff;
+      --text-secondary: #98989f;
+      --text-tertiary: #6e6e73;
+      --accent: #ffffff;
+      --accent-text: #000000;
+      --accent-soft: rgba(255, 255, 255, 0.12);
+      --dir-green: #30d158;
+      --dir-green-bg: rgba(48, 209, 88, 0.16);
+      --dir-green-border: rgba(48, 209, 88, 0.40);
+      --dir-red: #ff453a;
+      --dir-red-bg: rgba(255, 69, 58, 0.16);
+      --dir-red-border: rgba(255, 69, 58, 0.40);
+      --warn-amber: #ffd60a;
+      --warn-bg: rgba(255, 214, 10, 0.12);
+      --warn-border: rgba(255, 214, 10, 0.35);
+      --app-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --base-font-size: 16px;
+      --card-pad: 16px;
+      --card-gap: 14px;
+      --radius-card: 16px;
+      --radius-input: 10px;
+      --transition-speed: 0.18s;
+      --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.28);
+    }
+
+    html[data-theme="light"] {
+      --bg-primary: #f2f2f7;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #e5e5ea;
+      --bg-elevated: #f9f9fb;
+      --bg-header: rgba(242, 242, 247, 0.92);
+      --border-color: #d1d1d6;
+      --text-primary: #000000;
+      --text-secondary: #48484a;
+      --text-tertiary: #6e6e73;
+      --accent-soft: rgba(0, 0, 0, 0.08);
+      --dir-green: #1f8a3b;
+      --dir-green-bg: rgba(48, 209, 88, 0.14);
+      --dir-green-border: rgba(31, 138, 59, 0.35);
+      --dir-red: #c92a22;
+      --dir-red-bg: rgba(255, 69, 58, 0.12);
+      --dir-red-border: rgba(201, 42, 34, 0.35);
+      --warn-amber: #8a6200;
+      --warn-bg: rgba(255, 204, 0, 0.16);
+      --warn-border: rgba(138, 98, 0, 0.32);
+      --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    html[data-contrast="high"] { --border-color: #8e8e93; }
+    html[data-theme="light"][data-contrast="high"] { --border-color: #3a3a3c; }
+    html[data-bold="true"] body { font-weight: 600; }
+    html[data-bold="true"] .card-title, html[data-bold="true"] .header-title { font-weight: 800; }
+    html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data
